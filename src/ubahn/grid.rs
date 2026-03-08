@@ -22,7 +22,7 @@ impl Grid {
         STATIONS.get(name).map(|v| &**v)
     }
 
-    pub fn connect(&self, from: &Station, to: &Station) -> Result<(Station, Station), Error> {
+    pub fn connect(&self, from: &Station, to: &Station) -> Result<super::Connection, Error> {
         todo!()
     }
 
