@@ -30,6 +30,8 @@ impl Grid {
     pub fn connect(&self, from: &Station, to: &Station) -> super::Connection {
         println!("Finding connection from {} to {} ...", from.name(), to.name());
 
+        // TODO: apply breadth first search algorithm to find shortest path
+
         Connection::default()
     }
 
