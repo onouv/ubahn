@@ -1,3 +1,5 @@
+use std::fmt::{Display, Result};
+
 #[derive(Hash, Eq, PartialEq, Clone, Debug)]
 pub struct Station {
     id: u32,
@@ -22,3 +24,8 @@ impl Station {
     } 
 }
 
+impl Display for Station {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> Result {
+        write!(f, "id: {}, name: {}", self.id, self.name)
+    }
+}

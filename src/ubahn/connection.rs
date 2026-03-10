@@ -1,6 +1,6 @@
 use crate::ubahn::{lines::Line, station::Station};
 
-#[derive(Debug)]
+#[derive(Debug, Default)]
 pub struct Connection {
     id: u64,
     stations: Vec<Connectors>
